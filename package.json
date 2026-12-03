@@ -17,7 +17,16 @@
     "fast-uri": "^3.1.9",
     "js-yaml": "^4.3.2",
     "minimatch": "^9.0.6",
-    "semver": "^7.3.5"
+    "semver": "^7.3.5",
+    "@jest/reporters": {
+      "glob": "^14.0.7"
+    },
+    "jest-config": {
+      "glob": "^14.0.7"
+    },
+    "jest-runtime": {
+      "glob": "^14.0.7"
+    }
   },
   "description": "Detect modules with circular dependencies when bundling with webpack.",
   "version": "5.2.2",
